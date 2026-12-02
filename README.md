@@ -1,2 +1,2 @@
 # Rein
-A Ai assistant that can control my mac from my iphone
+An Ai assistant that can control my mac from my iphone
